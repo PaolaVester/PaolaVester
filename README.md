@@ -1,4 +1,4 @@
-## Hi there 👋
+## About me 👋
 
 <!--
 **PaolaVester/PaolaVester** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +14,11 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+- 🔭 I’m currently working on ...  Hello World ;) 
+- 🌱 I’m currently learning ... Hello World ;) 
+- 👯 I’m looking to collaborate on ... Hello World ;) 
+- 🤔 I’m looking for help with ... Hello World ;) 
+- 💬 Ask me about ... Hello World ;) 
+- 📫 How to reach me: Hello World ;) 
+- 😄 Pronouns: ... Hello World ;) 
+- ⚡ Fun fact: ... Hello World ;) 
